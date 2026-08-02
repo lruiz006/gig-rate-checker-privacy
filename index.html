@@ -1,0 +1,290 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+<meta charset="UTF-8">
+<meta name="viewport" content="width=device-width, initial-scale=1.0">
+<title>Privacy Policy — RateRadar</title>
+<style>
+  :root {
+    --bg: #f7f8fa;
+    --card-bg: #ffffff;
+    --text: #1f2430;
+    --muted: #5b6472;
+    --accent: #1a73e8;
+    --border: #e4e7eb;
+  }
+
+  * {
+    box-sizing: border-box;
+  }
+
+  body {
+    margin: 0;
+    padding: 0;
+    background: var(--bg);
+    color: var(--text);
+    font-family: -apple-system, BlinkMacSystemFont, "Segoe UI", Roboto, Helvetica, Arial, sans-serif;
+    line-height: 1.6;
+  }
+
+  .container {
+    max-width: 760px;
+    margin: 0 auto;
+    padding: 48px 24px 80px;
+  }
+
+  header {
+    margin-bottom: 40px;
+  }
+
+  header h1 {
+    font-size: 2rem;
+    margin: 0 0 8px;
+  }
+
+  header p.subtitle {
+    color: var(--muted);
+    margin: 0;
+    font-size: 0.95rem;
+  }
+
+  .card {
+    background: var(--card-bg);
+    border: 1px solid var(--border);
+    border-radius: 10px;
+    padding: 32px 36px;
+    box-shadow: 0 1px 3px rgba(0, 0, 0, 0.04);
+  }
+
+  .card + .card {
+    margin-top: 24px;
+  }
+
+  h2 {
+    font-size: 1.25rem;
+    margin: 0 0 12px;
+    padding-bottom: 8px;
+    border-bottom: 1px solid var(--border);
+  }
+
+  section {
+    margin-bottom: 32px;
+  }
+
+  section:last-child {
+    margin-bottom: 0;
+  }
+
+  p {
+    margin: 0 0 12px;
+  }
+
+  ul {
+    margin: 0 0 12px;
+    padding-left: 22px;
+  }
+
+  li {
+    margin-bottom: 8px;
+  }
+
+  .badge {
+    display: inline-block;
+    background: #e8f0fe;
+    color: var(--accent);
+    font-size: 0.75rem;
+    font-weight: 600;
+    letter-spacing: 0.04em;
+    text-transform: uppercase;
+    padding: 4px 10px;
+    border-radius: 999px;
+    margin-bottom: 4px;
+  }
+
+  .summary-grid {
+    display: grid;
+    grid-template-columns: repeat(auto-fit, minmax(200px, 1fr));
+    gap: 16px;
+    margin-top: 8px;
+  }
+
+  .summary-item {
+    background: #f0f6ff;
+    border: 1px solid #d6e6fd;
+    border-radius: 8px;
+    padding: 16px;
+  }
+
+  .summary-item h3 {
+    margin: 0 0 6px;
+    font-size: 0.95rem;
+    color: var(--accent);
+  }
+
+  .summary-item p {
+    margin: 0;
+    font-size: 0.85rem;
+    color: var(--muted);
+  }
+
+  a {
+    color: var(--accent);
+    text-decoration: none;
+  }
+
+  a:hover {
+    text-decoration: underline;
+  }
+
+  footer {
+    margin-top: 40px;
+    text-align: center;
+    color: var(--muted);
+    font-size: 0.85rem;
+  }
+
+  code {
+    background: #f0f2f5;
+    padding: 2px 6px;
+    border-radius: 4px;
+    font-size: 0.85em;
+  }
+</style>
+</head>
+<body>
+  <div class="container">
+    <header>
+      <span class="badge">Privacy Policy</span>
+      <h1>RateRadar</h1>
+      <p class="subtitle">Last updated: August 2, 2026</p>
+    </header>
+
+    <div class="card">
+      <section>
+        <h2>Overview</h2>
+        <p>
+          RateRadar is an Android app that helps drivers evaluate incoming Uber
+          trip offers by calculating an estimated pay rate (dollars per hour and per mile)
+          directly on screen. This Privacy Policy explains what the app does, what it does
+          not do, and how it handles information on your device.
+        </p>
+        <div class="summary-grid">
+          <div class="summary-item">
+            <h3>No account</h3>
+            <p>The app works entirely on your device. No sign-up or login is required.</p>
+          </div>
+          <div class="summary-item">
+            <h3>No data collection</h3>
+            <p>We do not collect, store, or transmit any personal data, analytics, or usage information.</p>
+          </div>
+          <div class="summary-item">
+            <h3>Screenshots deleted instantly</h3>
+            <p>Temporary screenshots are analyzed in memory and discarded immediately — never saved to storage.</p>
+          </div>
+        </div>
+      </section>
+
+      <section>
+        <h2>How the App Works</h2>
+        <p>
+          RateRadar uses Android's <strong>Accessibility Service</strong> to detect
+          when a trip offer screen appears in the Uber Driver app. This permission is used
+          solely to recognize that a trip offer is on screen so the app can present you with
+          a calculated rate. It is not used to read, log, or interact with any other content
+          or app on your device.
+        </p>
+        <p>
+          When a trip offer is detected, the app captures a temporary, in-memory screenshot
+          of the offer details (such as fare, estimated time, and distance) in order to
+          calculate a $/hr and $/mi estimate. This screenshot:
+        </p>
+        <ul>
+          <li>Is processed entirely on your device.</li>
+          <li>Is never written to disk, photo gallery, or any persistent storage.</li>
+          <li>Is never uploaded, transmitted, or shared with us or any third party.</li>
+          <li>Is discarded immediately after the relevant numbers are extracted from it.</li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Information We Collect</h2>
+        <p>
+          We do not collect any personal information. Specifically, the app does not collect,
+          store, or transmit:
+        </p>
+        <ul>
+          <li>Your name, email address, phone number, or any other contact information.</li>
+          <li>Your location, trip history, or Uber account details.</li>
+          <li>Screenshots, images, or any content displayed by the Uber Driver app.</li>
+          <li>Analytics, crash reports, advertising identifiers, or usage statistics.</li>
+        </ul>
+        <p>
+          There are no servers involved — the app does not have a backend, and it does not
+          send any data over the internet.
+        </p>
+      </section>
+
+      <section>
+        <h2>Permissions We Use</h2>
+        <p>The app requests the following Android permissions, used only as described:</p>
+        <ul>
+          <li>
+            <strong>Accessibility Service</strong> — to detect when a trip offer is displayed
+            in the Uber Driver app.
+          </li>
+          <li>
+            <strong>Screenshot / Display capture</strong> — to briefly read the fare, time,
+            and distance shown on a trip offer, purely in memory, before the image is
+            discarded.
+          </li>
+          <li>
+            <strong>Display over other apps (overlay)</strong> — to show the calculated
+            rate on screen as a small overlay while you're using the Uber Driver app.
+          </li>
+        </ul>
+      </section>
+
+      <section>
+        <h2>Data Sharing</h2>
+        <p>
+          Because we do not collect any data, we have nothing to share. We do not sell,
+          rent, or share any information with advertisers, analytics providers, or any
+          other third party.
+        </p>
+      </section>
+
+      <section>
+        <h2>Children's Privacy</h2>
+        <p>
+          This app is intended for use by rideshare drivers and is not directed at
+          children. We do not knowingly collect information from anyone, including
+          children under 13.
+        </p>
+      </section>
+
+      <section>
+        <h2>Changes to This Policy</h2>
+        <p>
+          If this Privacy Policy is ever updated, the revised version will be posted on
+          this page with an updated "Last updated" date. Continued use of the app after
+          any changes constitutes acceptance of the revised policy.
+        </p>
+      </section>
+
+      <section>
+        <h2>Contact Us</h2>
+        <p>
+          If you have any questions about this Privacy Policy or how the app works, please
+          contact us at
+          <a href="mailto:your@email.com">your@email.com</a>.
+        </p>
+      </section>
+    </div>
+
+    <footer>
+      &copy; 2026 RateRadar. This app is not affiliated with, endorsed by, or
+      sponsored by Uber Technologies, Inc.
+    </footer>
+  </div>
+</body>
+</html>
